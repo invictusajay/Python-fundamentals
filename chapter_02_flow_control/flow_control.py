@@ -40,21 +40,3 @@ not False           # ---> True
 # - A block starts after a colon (:) when indentation increases (standard: 4 spaces).
 # - Blocks can contain nested blocks inside them.
 # - A block ends when indentation returns to the previous level.
-
-
-
-
-
-# --- 5. RUNNABLE EXAMPLE: IF, ELIF, AND ELSE ---
-print('--- Qualifier Eligibility Checker ---')
-score = int(input('Enter your practice test score (0-100): '))
-assignment_avg = int(input('Enter your assignment average (0-100): '))
-
-if score >= 85 and assignment_avg >= 40:
-    print('Distinction! Ready for top-tier performance.')
-elif score >= 40 and assignment_avg >= 40:
-    print('Qualified! You cleared the cutoff.')
-elif assignment_avg < 40:
-    print('Not eligible: Assignment average must be at least 40.')
-else:
-    print('Did not clear the exam cutoff. Keep practicing!')
